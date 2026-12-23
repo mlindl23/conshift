@@ -28,7 +28,7 @@ ConShift extends a frozen current-turn predictor with a lightweight GRU-based te
 Historical results on an in-distribution (ID) benchmark of 969 turns. AP means average precision. Higher AP/AUROC and lower Brier are better.
 
 | Model | AP (%) | AUROC (%) | Brier |
-|---|---:|---:|---:|
+|:---:|:---:|:---:|:---:|
 | Constant prior | 78.74 | 50.00 | 0.1677 |
 | Single-step temporal baseline | 88.98 | 70.65 | 0.1579 |
 | Original probe | 91.70 | 76.03 | 0.1417 |
@@ -37,7 +37,7 @@ Historical results on an in-distribution (ID) benchmark of 969 turns. AP means a
 Constant prior predicts the training failure rate for every input. Original probe uses only the current hidden state. Single-step temporal baseline combines the current hidden state with its difference from the previous turn.
 
 | Component removal | AP (%) | AUROC (%) | Brier |
-|---|---:|---:|---:|
+|:---:|:---:|:---:|:---:|
 | Full model | 94.83 | 83.47 | 0.1253 |
 | Without historical correction | 92.22 | 77.32 | 0.1387 |
 | Without instruction shift | 92.81 | 78.77 | 0.1442 |
